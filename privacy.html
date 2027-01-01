@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Avleria privacy policy</title>
 <meta name="description" content="How the Android app Avleria handles your data: it stays encrypted on your phone and is not sent to the developer.">
@@ -9,7 +11,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="40" height="40">Avleria</a><nav><a href="index.html">The app</a><a href="privacy.html" aria-current=page>Privacy policy</a><a href="support.html">Help and contact</a></nav></header>
+<header class="top"><a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="40" height="40">Avleria</a><nav><a href="index.html">The app</a><a href="download.html">Download</a><a href="privacy.html" aria-current=page>Privacy policy</a><a href="support.html">Help and contact</a></nav></header>
 <main>
 <div class="one w"><article class="sheet text">
 <h1>Avleria privacy policy</h1>
@@ -22,7 +24,7 @@
 <ul>
 <li>Documents: photos, scans and PDF files, the text read from them, and their titles, dates, doctors, clinics, tags and notes.</li>
 <li>Medicines, their times, and which doses you marked as taken or skipped.</li>
-<li>Vitals readings: blood pressure, pulse and temperature.</li>
+<li>Vitals readings: blood pressure, pulse, temperature and blood sugar.</li>
 <li>Doctor's visits you note down.</li>
 <li>A patient's name, only if you enter one to have new documents checked against it.</li>
 <li>Your settings, and a short technical report about faults and reminders. It holds no names, documents or health details.</li>
@@ -30,13 +32,17 @@
 <p>The app uses this data only to show you your records and to remind you. Text in documents is read on the phone, by software inside the app.</p>
 
 <h2>What leaves your phone</h2>
-<p>The app has no permission to use the internet, so it cannot send anything by itself. Your data leaves the app only when you do one of these things:</p>
+<p>The app never sends your data by itself. It leaves the app only when you do one of these things:</p>
 <ul>
 <li><strong>You share a record.</strong> It goes to the app or person you choose. From then on, their rules apply.</li>
 <li><strong>You save a backup.</strong> It is written to the place you choose. If that place belongs to a cloud service, such as Google Drive, that service uploads the file. Automatic backups are always locked with your password. A copy you save without a password can be read by anyone who gets it.</li>
 <li><strong>You write to us.</strong> See "If you write to us" below.</li>
 </ul>
 <p>Android's own automatic backup is switched off for this app.</p>
+
+<h2>Updates of the app</h2>
+<p>From version 1.8.0 on, the app uses the internet for one thing only: to ask whether a newer version of itself exists, and to download it if you agree. It asks when you open the app, at most once a day, and only the address avleria.pages.dev. Every other address is closed to it.</p>
+<p>Nothing about you, your phone or your records is part of that question. As with every website, the company that hosts the address, Cloudflare, sees your internet (IP) address. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>. You can switch this off in the app's settings under "Updates". Versions before 1.8.0 cannot use the internet at all.</p>
 
 <h2>Google services on your phone</h2>
 <ul>
@@ -47,6 +53,7 @@
 <ul>
 <li><strong>Notifications, exact alarms, full-screen alarm, vibration, start after a restart:</strong> to remind you on time.</li>
 <li><strong>Fingerprint, face or screen lock:</strong> to lock the app. Android checks it; the app never sees your fingerprint or face.</li>
+<li><strong>Internet, installing apps:</strong> only for updates of Avleria itself, and only when you agree. Android asks you separately before the first one.</li>
 <li><strong>Work in the background, keep the phone awake:</strong> to finish reading a document and to ring an alarm.</li>
 </ul>
 <p>The app does not ask for your location, contacts, microphone or camera, or for access to all your files. Photos are taken with your phone's camera app or Google's scanner. The app sees only the pictures and files you pick.</p>
@@ -70,7 +77,7 @@
 <p>You can ask us at any time what we hold about you, and have it corrected or deleted.</p>
 
 <h2>This website</h2>
-<p>This website has no cookies, no tracking and no forms. It is hosted by GitHub, which records visitors' internet (IP) addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+<p>This website has no cookies, no tracking and no forms. It is hosted by GitHub, which records visitors' internet (IP) addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. The app file is kept with Cloudflare, which sees the IP address of everyone who downloads it.</p>
 
 <h2>Children</h2>
 <p>Avleria is meant for adults who keep their own records or those of someone they care for. It is not directed at children, and we do not knowingly collect data from children.</p>
